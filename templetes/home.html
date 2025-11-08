@@ -1,0 +1,40 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <div class="content">
+        <h1>Hi, I’m Neha 👋</h1>
+        <p>Welcome to my portfolio! I’m a passionate web developer  to build powerful,efficient and dynamic web applications using django..</p>
+    </div>
+
+    <!-- Right side navigation -->
+    <div class="sidebar">
+        <h2 id="menu-btn">☰ Menu</h2>
+        <div id="menu-links" class="menu-links">
+            <a href="about" >About Me</a>
+            <a href="contact">Find Me</a>
+            <a href="skills">Skills</a>
+            <a href="resume">Resume</a>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const menuLinks = document.getElementById('menu-links');
+
+        menuBtn.addEventListener('click', () => {
+            menuLinks.classList.toggle('show');
+        });
+    </script>
+
+    <!-- Page content -->
+    
+</body>
+</html>

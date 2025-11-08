@@ -1,0 +1,21 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Resume</title>
+</head>
+<body>
+    <h1>My Resume</h1>
+
+    {% for r in resumes %}
+        <p>
+            <strong>{{ r.title }}</strong>: 
+            <a href="{{ r.file.url }}" target="_blank">Download</a>
+        </p>
+    {% empty %}
+        <p>No resume uploaded yet.</p>
+    {% endfor %}
+    <a href="back">Back To Home</a>
+</body>
+</html>

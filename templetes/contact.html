@@ -1,0 +1,38 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Me</title>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div>
+        <h1>Find Me Online 🌐</h1>
+        <p>Connect with me on these platforms:</p>
+
+        {% for c in contacts %}
+            <p>
+                {% if "linkedin" in c.platform|lower %}
+                    <i class="fab fa-linkedin"></i>
+                {% elif "github" in c.platform|lower %}
+                    <i class="fab fa-github"></i>
+                {% elif "email" in c.platform|lower %}
+                    <i class="fas fa-envelope"></i>
+                {% elif "instagram" in c.platform|lower %}
+                    <i class="fab fa-instagram"></i>
+                {% else %}
+                    <i class="fas fa-link"></i>
+                {% endif %}
+                
+                <strong>{{ c.platform }}:</strong>
+                <a href="{{ c.link }}" target="_blank">{{ c.link }}</a>
+            </p>
+        {% empty %}
+            <p>No contact links available yet.</p>
+        {% endfor %}
+        <a href="back">Back To Home</a>
+    </div>
+</body>
+</html>

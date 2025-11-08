@@ -1,0 +1,90 @@
+/* === Global === */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* main text area */
+.content {
+    padding: 100px;
+    margin-right: 250px;  /* leaves space for sidebar */
+    text-align: left;     /* keep text aligned neatly */
+}
+
+
+/* === Main Content === */
+.content {
+    flex: 1;
+    padding: 80px;
+    margin-right: 250px;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 600;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #ccc;
+}
+
+/* === Sidebar === */
+.sidebar {
+    position: fixed;
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: 220px;
+    background-color: #111;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px;
+    box-shadow: -3px 0 8px rgba(255, 255, 255, 0.05);
+}
+
+/* === Menu Button === */
+.sidebar h2 {
+    color: #00bcd4;
+    margin-bottom: 20px;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    user-select: none;
+    transition: 0.3s;
+}
+
+.sidebar h2:hover {
+    color: #03e9f4;
+}
+
+/* === Menu Links === */
+.menu-links {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    transition: all 0.3s ease-in-out;
+}
+
+.menu-links.show {
+    display: flex;
+}
+
+.menu-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 10px 0;
+    transition: 0.3s;
+}
+
+.menu-links a:hover {
+    color: #00bcd4;
+    transform: scale(1.05);
+}
